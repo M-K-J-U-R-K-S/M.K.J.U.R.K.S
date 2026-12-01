@@ -1,7 +1,7 @@
 import {
   api, requireLogin, renderNavbar, el,
   showError, clearMessage, withBusy, starText, safeWebsite
-} from './common.js?v=merged-5';
+} from './common.js?v=merged-6';
 
 if (requireLogin()) {
   renderNavbar('gyms.html');

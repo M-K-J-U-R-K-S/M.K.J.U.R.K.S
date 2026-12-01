@@ -1,4 +1,4 @@
-import { createApi } from '../api.js?v=merged-5';
+import { createApi } from '../api.js?v=merged-6';
 
 const TOKEN_KEY = 'pump_check_access_token';
 const LOGIN_PAGE = 'login.html';
@@ -12,7 +12,7 @@ export const api = createApi({
 });
 
 export function isLoggedIn() {
-  return Boolean(sessionStorage.getItem(TOKEN_KEY));
+  return Boolean(localStorage.getItem(TOKEN_KEY));
 }
 
 // Call at the top of every page that needs a logged-in user

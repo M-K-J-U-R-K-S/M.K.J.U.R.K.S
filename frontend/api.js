@@ -1,5 +1,5 @@
 /** Pump Check API client. Import with <script type="module">; no service keys here. */
-export function createApi({ baseUrl = 'http://127.0.0.1:8000', storage = globalThis.sessionStorage,
+export function createApi({ baseUrl = 'http://127.0.0.1:8000', storage = globalThis.localStorage,
                             fetchImpl = globalThis.fetch, onUnauthorized = () => {} } = {}) {
   const key = 'pump_check_access_token';
   async function request(path, { method = 'GET', body } = {}) {

@@ -1,4 +1,4 @@
-import { api, requireLogin, renderNavbar } from './common.js?v=merged-5';
+import { api, requireLogin, renderNavbar } from './common.js?v=merged-6';
 if (requireLogin()) {
   renderNavbar('index.html');
   api.me().then(user => {

@@ -1,4 +1,4 @@
-import { api, isLoggedIn, showError, showSuccess, clearMessage, withBusy } from './common.js?v=merged-5';
+import { api, isLoggedIn, showError, showSuccess, clearMessage, withBusy } from './common.js?v=merged-6';
 
 const HOME_PAGE = 'index.html';
 

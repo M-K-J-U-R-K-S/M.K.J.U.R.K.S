@@ -1,7 +1,7 @@
 import {
   api, requireLogin, renderNavbar, el,
   showError, showSuccess, clearMessage, withBusy, safeWebsite
-} from './common.js?v=merged-5';
+} from './common.js?v=merged-6';
 import { compressImage } from './image-utils.js';
 
 const gymId = new URLSearchParams(window.location.search).get('id');
