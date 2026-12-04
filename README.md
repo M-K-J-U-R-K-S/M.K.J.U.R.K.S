@@ -11,7 +11,7 @@ Pump Check is a web app that combines gym discovery and reviews, workout trackin
 1. Install the backend packages from the repository root:
    - `python -m venv venv`
    - Activate it: `venv\Scripts\Activate.ps1` (Windows PowerShell) or `source venv/bin/activate` (Mac/Linux)
-   - `pip install -r requirements-dev.txt`
+   - `pip install -r requirements-dev.txt` (needed to match our exact library/requirements)
 2. Copy `.env.example` to `.env` and fill in `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `DATABASE_URL`, and `USDA_API_KEY` (also `GROQ_API_KEY` if you want the Groq feature). Create the tables by running `backend/schema.sql` in the Supabase SQL Editor, and run `backend/setup/storage.sql` for review photos.
 3. Start the backend: `python -m uvicorn app.main:app --app-dir backend --reload` (API docs at http://127.0.0.1:8000/docs).
 4. In a second terminal, start the frontend: `python -m http.server 5500 --directory frontend`, then open http://127.0.0.1:5500/login.html. If you have the Live Server extension in VS Code, you can right-click `login.html` and choose "Open with Live Server" instead.
